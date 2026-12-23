@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const line =
-  "it's 3pm. i'm empty, you're rereading the same email for the fourth time. refill me and we'll both call this productivity.";
+  "it's 3pm. i'm empty, you're rereading the same email for the fourth time. refill me and we'll both call it productivity.";
 
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(`${outputDir}/entry.txt`, `${line}\n`, 'utf8');
